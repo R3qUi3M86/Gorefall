@@ -32,3 +32,10 @@ The game started in 2021 as a course project, written without AI. Since December
 The concepts and base models of the characters, some textures and the music come from AI generators.
 
 This repository holds only the builds. The source code is private.
+
+## Copyright
+
+© 2021-2026 Michal Rolski. All rights reserved. You may download and play the game for free, but not modify, resell or redistribute it.
+
+This doesn't cover the borrowed assets: many sounds and some graphics are still placeholders, many of them from Heretic and Hexen.
+They belong to their owners and are being replaced.
